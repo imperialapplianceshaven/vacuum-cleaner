@@ -349,7 +349,7 @@ a { color: inherit; }
 /* .socials { display: flex; justify-content: flex-end; gap: 14px; padding-bottom: 20px; }
 .socials a { display: block; padding: 6px; } */
 .footer-links details { border-top: 1px solid rgba(255, 255, 255, .2); }
-.footer-links details:last-child { border-bottom: 0px solid rgba(255, 255, 255, .2); }
+.footer-links details:last-child { border-bottom: 1px solid rgba(255, 255, 255, .2); }
 .footer-links summary { padding: 22px 0; font: 700 15px/1 var(--font-label); letter-spacing: .22em; text-transform: uppercase; }
 .footer-links p { padding-bottom: 22px; color: rgba(255, 255, 255, .85); }
 .copyright { margin-top: 32px; font-size: .8rem; text-align: center; color: rgba(255, 255, 255, .8); }
