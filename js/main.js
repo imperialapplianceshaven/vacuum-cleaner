@@ -297,14 +297,9 @@
       data.delivery = text(card, '.tier__ship');
       Object.keys(adData).forEach(function (k) { data[k] = adData[k]; });
       data.page = window.location.href.split('?')[0];
-      data._subject = 'New order: ' + data.package + ' (' + data.name + ')';
+      data.subject = 'New order: ' + data.package + ' (' + data.name + ')';
 
       var endpoint = form.action;
-      if (endpoint.indexOf('formsubmit.co/') > -1 && endpoint.indexOf('/ajax/') === -1) {
-        endpoint = endpoint.replace('formsubmit.co/', 'formsubmit.co/ajax/');
-        data._template = 'table';
-        data._captcha = 'false';
-      }
 
       var original = label.textContent;
       button.disabled = true;
