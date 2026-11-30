@@ -107,8 +107,7 @@
            FormSubmit: https://formsubmit.co/your@email.com
            Formspree:  https://formspree.io/f/YOUR_FORM_ID
          Nothing in main.js needs editing. -->
-    <form class="offer" id="order" action="https://formsubmit.co/imperialapplianceshaven@gmail.com" method="POST" novalidate>
-
+    <form class="offer" id="order" action="https://api.web3forms.com/submit" method="POST" novalidate>
       <!-- Step 1: Single-Tier Package -->
       <fieldset class="offer__step">
         <legend class="step-title"><span class="step-num">1</span> Your Package (Single Tier)</legend>
@@ -116,6 +115,8 @@
         <div class="tiers tiers--single">
           <label class="tier">
             <input type="radio" name="package" value="2-in-1 Wireless Vacuum Cleaner (1 Unit)" checked>
+            <input type="hidden" name="access_key" value="66336e99-a5b4-4718-ae38-2c2e9be5153e">
+            <input type="hidden" name="from_name" value="Imperial - Vacuum Cleaner">
             <span class="tier__body">
               <span class="tier__badge tier__badge--red">Single Tier Offer</span>
               <span class="tier__name">1 Complete 2-in-1 Vacuum Kit</span>
